@@ -1,0 +1,9 @@
+:HL["/hyo-propuesta/_next/static/chunks/1qom51he0e5ey.css","style"]
+:HL["/hyo-propuesta/_next/static/media/PlexMono_400-s.p.40sczeszzbjw1.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/hyo-propuesta/_next/static/media/PlexMono_500-s.p.0oace-s_gkfks.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/hyo-propuesta/_next/static/media/PlexSansCondensed_600-s.p.2f8v_r0u-86a-.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/hyo-propuesta/_next/static/media/PlexSansCondensed_700-s.p.3wpw6uqqui0_c.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/hyo-propuesta/_next/static/media/PlexSans_400-s.p.0wiir8udbzjvx.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/hyo-propuesta/_next/static/media/PlexSans_400_Italic-s.p.21p5jhwjp2_gn.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/hyo-propuesta/_next/static/media/PlexSans_500-s.p.0wiir8udbzjvx.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"lCjl3S8TY3_8ApfO5MDgE"}
